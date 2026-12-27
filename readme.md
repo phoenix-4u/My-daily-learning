@@ -105,13 +105,18 @@
 # Day 224 - 28/10/2026
 
 # Day 223 - 27/10/2026
+##  Agents, Workflows, and Chatbots — What's Actually Different
+- An agentic system is where an LLM autonomously pursues a goal until a stop condition is met.
+- A deterministic workflow is where a developer authors a sequence of steps that executes predictably.
+- An autonomous agent plans its own steps without agent intervention
+- If the workflow is non-deterministic, then it's agentic; otherwise, it's not.
 
 # Day 222 - 26/10/2026
 ## Chris Shenefiel Interview
 - For GDPR, the data used to train the algorithm and model has to be unbiased.
 - A mixed team (govt, legal, internal, compliance, etc.) is necessary to ensure that all aspects are taken care of while designing data security.
 - For future AI-based systems, defining proper policies and monitoring them in production will be key for a truly responsible AI system.
-- Sometimes, because of bias embedded in data, the AI systems can also become Biased. But the question we have to ask is the result by AI a little better than what a human could have done?
+- Sometimes, because of bias embedded in data, the AI systems can also become Biased. But the question we have to ask is: is the result by AI a little better than what a human could have done?
 
 # Day 221 - 25/10/2026
 ## Examples of Fairness
@@ -125,15 +130,15 @@
 - The AI-based computer vision systems should be unbiased in terms of detecting disabilities.
 - The speech-to-text and text-to-speech applications also should not be biased based on disabilities or first language.
 - The GenAI-based evaluation system should be unbiased when evaluating job applications based on abilities.
-- The system response also should not be biased so that it only provides the best answer
-- Discrimination in Captha visuals/text should be avoided with multiple validation.
+- The system's response also should not be biased so that it only provides the best answer
+- Discrimination in Captha visuals/text should be avoided with multiple validations.
 - Humans prefer human evaluation for life-changing decisions like hiring and evaluation
 
 # Day 219 - 23/10/2026
 ## Fairness part#1
 - The COMPAS system was initially developed for generating recommendations for parole officers, but since then has been used in the judicial system, which racially biases one group
 - The Algorithm of Oppression exposed Google's autocomplete flaw that is racially biased based on users' data
-- Facebook angry emoji, which equaled 5 likes, was used for recommendation, which was prioritizing hateful content
+- Facebook's angry emoji, which equaled 5 likes, was used for recommendation, which was prioritizing hateful content
 - The B and G found that the 3 systems of Microsoft, Face++ and IBM performed better on white European males than Black African females.
 - They concluded that the benchmark data systems should be unbiased.
 
