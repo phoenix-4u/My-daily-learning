@@ -106,7 +106,14 @@
 
 # Day 224 - 28/10/2026
 ## Tool Use as the Foundation of Agency
-
+- Tool use has 3 stages: tool definition that is passed at inference time, tool call that the model makes based on the tool definition, and observation that comes back from the tool call
+- When the model decides to use a tool call, the stop reason is tool_use.
+- The client-side tool call is executed on the host computer, whereas server-side tool calls (such as web search) are taken care of by the model.
+- In a workflow, the developer defines what tools will be used. In an agentic system, the model decides which tool to call at inference time
+- Claude selects tools based on the tool definition. An under-defined definition means unreliable tool selection.
+- Tools can be of 3 types - Data access (read), Computation (mostly read like running code/calculators), and external APIs (both read and write)
+- After the tool call execution, the observation is sent back to the model using a technique called tool call injection.
+- Based on the result, the model decides whether to stop or carry on with the next iteration.
 
 # Day 223 - 27/10/2026
 ##  Agents, Workflows, and Chatbots — What's Actually Different
@@ -116,7 +123,6 @@
 - If the workflow is non-deterministic, then it's agentic; otherwise, it's not.
 - An augmented LLM contains a base language model, some sort of vector store for retrieval and memory as harness
 - <img width="1919" height="1075" alt="image" src="https://github.com/user-attachments/assets/70ea39d1-c21f-4036-a5fa-aeec0ba6da21" />
-- Claude selects tools based on the tool definition. An unreliable definition means unreliable tool selection 
 
 # Day 222 - 26/10/2026
 ## Chris Shenefiel Interview
