@@ -103,6 +103,12 @@
 # Day 226 - 30/10/2026
 
 # Day 225 - 29/10/2026
+## Perception, Reasoning, Action, and Observation
+- Perception - Taking a look at the context window to see what's available.
+- Reasoning - The model dynamically adapts to what it saw in the context window to take the next best option.
+- Action - Based on the reasoning done by the model, call a tool to take the necessary action
+- Observation -  Return the output from the tool use and append it to the context window as an observation.
+- <img width="1868" height="1016" alt="image" src="https://github.com/user-attachments/assets/a32a8d87-dfad-4281-8f63-42d60b9c3615" />
 
 # Day 224 - 28/10/2026
 ## Tool Use as the Foundation of Agency
@@ -111,7 +117,7 @@
 - The client-side tool call is executed on the host computer, whereas server-side tool calls (such as web search) are taken care of by the model.
 - In a workflow, the developer defines what tools will be used. In an agentic system, the model decides which tool to call at inference time
 - Claude selects tools based on the tool definition. An under-defined definition means unreliable tool selection.
-- Tools can be of 3 types - Data access (read), Computation (mostly read like running code/calculators), and external APIs (both read and write)
+- Tools can be of 3 types: Data access (read), Computation (mostly read, like running code/calculators), and external APIs (both read and write)
 - After the tool call execution, the observation is sent back to the model using a technique called tool call injection.
 - Based on the result, the model decides whether to stop or carry on with the next iteration.
 
