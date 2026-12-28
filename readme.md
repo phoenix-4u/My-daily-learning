@@ -105,6 +105,8 @@
 # Day 225 - 29/10/2026
 
 # Day 224 - 28/10/2026
+## Tool Use as the Foundation of Agency
+
 
 # Day 223 - 27/10/2026
 ##  Agents, Workflows, and Chatbots — What's Actually Different
@@ -112,6 +114,9 @@
 - A deterministic workflow is where a developer authors a sequence of steps that executes predictably.
 - An autonomous agent plans its own steps without agent intervention
 - If the workflow is non-deterministic, then it's agentic; otherwise, it's not.
+- An augmented LLM contains a base language model, some sort of vector store for retrieval and memory as harness
+- <img width="1919" height="1075" alt="image" src="https://github.com/user-attachments/assets/70ea39d1-c21f-4036-a5fa-aeec0ba6da21" />
+- Claude selects tools based on the tool definition. An unreliable definition means unreliable tool selection 
 
 # Day 222 - 26/10/2026
 ## Chris Shenefiel Interview
