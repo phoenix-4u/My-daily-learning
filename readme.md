@@ -101,6 +101,23 @@
 # Day 227 - 31/10/2026
 
 # Day 226 - 30/10/2026
+## Loop Control — Stopping, Iterating, and Escalating
+- <img width="1865" height="980" alt="image" src="https://github.com/user-attachments/assets/71db7da4-d049-43b1-bb7e-f62ced102da3" />
+- Loop Controls
+  1. Termination condition tells the agents when it is done
+  2. Turn budget is an explicit number set by developers to restrict maximum loop iterations
+  3. Escalation is handing off to a human when the agent is not able to proceed further.
+- There are 4 termination scenarios
+  1. Task complete - model provides end_turn
+  2. Error Threshold - too many consecutive failures
+  3. Budget exhausted - token or turn limit reached
+  4. Stop Signal - The orchestrator or the agent explicitly asks the agent to halt the proceedings
+- <img width="1883" height="966" alt="image" src="https://github.com/user-attachments/assets/f67bba17-60b9-4c25-8334-1d8502bfd7e0" />
+- Turn budgets are always safety backstops which are tracked by the orchestrator or the controlling program
+- Making progress vs spinning - it's the phenomenon of proceeding towards the goal vs being stuck in the same loop that repeats the same patterns.
+- Spinning can be identified by comparing the last n observations for similarity. If the observations are similar, then the loop is likely stuck.
+- Iteration vs escalation - the model should keep iterating if it can still make progress; otherwise, it should escalate to a human. Either way, these instructions should be explicit.
+- All these help to limit cost for runaway agents and also help not commit unrecoverable mistakes, thus bolstering reliability.
 
 # Day 225 - 29/10/2026
 ## Perception, Reasoning, Action, and Observation
