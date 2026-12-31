@@ -99,6 +99,11 @@
 # Day 228 - 01/11/2026
 
 # Day 227 - 31/10/2026
+## When Workflows Outperform Agents
+- Workflows work at compile time, whereas agents are designed at runtime
+- <img width="1888" height="985" alt="image" src="https://github.com/user-attachments/assets/9d2794b2-c887-45f0-bbe0-d69dea90b5c4" />
+- 3 things decide if a workflow trumps agents - if the input is structured, if the output needs to be structured, and if every step is known before runtime
+- Agent pitfalls - costs tokens for every run and each output step is never auditable. Agents should not be used unless it's necessary.
 
 # Day 226 - 30/10/2026
 ## Loop Control — Stopping, Iterating, and Escalating
