@@ -99,6 +99,16 @@
 # Day 229 - 02/11/2026
 
 # Day 228 - 01/11/2026
+## Choosing the Right Architecture
+- Architecture should be designed in order of complexity. agents should be the last choice if workflow is not able to satisfy the need.
+- When to use agents
+  1. The goal is open ended and cannot be pre-specified
+  2. Tool sequences are unpredictable at design time
+  3. Tasks require dynamic planning
+- Workflows give reliability whereas agents give adaptibility
+- Tradeoffs - cost vs capability, auditability vs flkexibility and above.
+- Complexity should be introduced only when a simple workflow does not meet its goal and only to the part that needs it.
+- A hybrid approach includes an orchestrator that rotes specifc topics to specialist agents which can generate open ended goals
 
 # Day 227 - 31/10/2026
 ## When Workflows Outperform Agents
